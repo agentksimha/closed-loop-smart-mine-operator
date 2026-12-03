@@ -1,0 +1,8 @@
+cpp/build/
+__pycache__/
+*.pyc
+data/index/
+data/index_seed/
+data/raw_docs/*
+!data/raw_docs/.gitkeep
+.pytest_cache/

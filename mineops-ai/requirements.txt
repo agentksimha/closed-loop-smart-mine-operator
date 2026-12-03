@@ -1,0 +1,14 @@
+numpy
+scikit-learn
+faiss-cpu
+rank-bm25
+pypdf
+pytesseract    # OCR fallback for scanned/handwritten PDFs (needs the tesseract binary)
+pdf2image      # PDF page -> image for OCR (needs poppler)
+pillow
+pytest
+# real embeddings + reranker (needs a one-time model download)
+sentence-transformers
+# optional
+python-docx      # ingest .docx
+google-genai     # Gemini agent backend
