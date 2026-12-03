@@ -7,7 +7,7 @@ Research prototype - disconnected from any physical machine; it does not replace
 ## Investigation state machine
 
 <p align="center">
-  <img src="dashboard/mermaid.png" width="700" alt="MineOps AI investigation state machine: monitoring, anomaly detection, diagnosis, proposal, validation, human approval, execution, response observation, verification, resolution or escalation">
+  <img src="dashboard/mermaid-diagram.png" width="700" alt="MineOps AI investigation state machine: monitoring, anomaly detection, diagnosis, proposal, validation, human approval, execution, response observation, verification, resolution or escalation">
 </p>
 
 Each anomaly runs this loop. Rejected or denied proposals and exhausted retries escalate to a human instead of retrying.
