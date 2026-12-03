@@ -4,6 +4,13 @@ AI-assisted closed-loop monitoring, diagnosis and supervisory control of **simul
 Research prototype - disconnected from any physical machine; it does not replace OEM controllers or safety PLCs.
 
 **AI proposes -> deterministic C++ validates -> low-level controller executes -> twin verifies -> agent reassesses.**
+## Investigation state machine
+
+<p align="center">
+  <img src="dashboard/mermaid.png" width="700" alt="MineOps AI investigation state machine: monitoring, anomaly detection, diagnosis, proposal, validation, human approval, execution, response observation, verification, resolution or escalation">
+</p>
+
+Each anomaly runs this loop. Rejected or denied proposals and exhausted retries escalate to a human instead of retrying.
 
 ## 1. Build your knowledge index (do this first)
 
