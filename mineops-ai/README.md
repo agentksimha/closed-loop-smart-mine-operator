@@ -73,11 +73,7 @@ Retrieval = BM25 + dense, Reciprocal Rank Fusion, optional cross-encoder rerank.
     ai_engine/feedback/       expected-vs-actual evaluator, investigation orchestrator
     ai_engine/scenarios.py    fault-injection scenarios; ai_engine/demo.py CLI
 
-## 4. Status and limits (read before putting this on a resume)
 
-Built and tested: RAG pipeline, haul-truck twin (thermal, lubrication, powertrain), 4 injectable faults
-(cooling degradation, fan failure, lubrication degradation, coolant sensor drift), fan/load controller with rate limiting and latching
-protection, deterministic decision engine with action lifecycle and audit log, response evaluator, bounded orchestrator.
 
 Not built yet: hydraulic shovel, Isolation Forest / fault classifier (the monitor is a rule/residual stand-in),
 gRPC/Protobuf, MQTT, PostgreSQL, FastAPI, Streamlit dashboard, Docker, PSO optimisation.
